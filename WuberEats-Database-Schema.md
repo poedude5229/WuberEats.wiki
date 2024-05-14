@@ -4,7 +4,7 @@
 
 ![wuberEats-database-schema]
 
-[wuberEats-database-schema]: https://res.cloudinary.com/djuzk5um3/image/upload/v1715665578/WuberEats/e74dc5a0-874f-42de-a3c0-a7e57455eab6.png
+[wuberEats-database-schema]: https://res.cloudinary.com/dyr9v2ynr/image/upload/v1715722885/bound2_pi5pi4.png
 
 # **Users Schema**
 
