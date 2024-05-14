@@ -86,13 +86,19 @@
 
 ### Post a review 
 * as a logged in user i would like to be able to post a review with a description and a star rating
-   * when im on the `/new-review` i would like to have a form where i can share my opinion of this place
+   * when I'm on the `/new-review` page i would like to have a form where i can share my opinion of this place
      * i want to be able able to write and submit this review
 
 
+### Update a review 
+ * as a logged in user, if i created a review i would to be able to update it at `/review/:id
+    * i want to be able to click a button to update my review in case i changed my opinion of the restaurant 
+      * i want to be able to change my star rating to my new rating 
 
-
-
+### Delete a review
+  * as a logged in user if i created a review i would like to be able to delete it at `/review/:id`
+     * when i delete this review i would like a button to come back to post another review if i ever decide to
+       * i would like the website to delete all of the data and update the review information
 
 
 ### Viewing Menus
