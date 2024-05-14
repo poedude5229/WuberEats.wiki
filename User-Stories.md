@@ -107,13 +107,13 @@
        * when i click on the shopping cart icon i would like a pop up of the cart on the right side of the screen
 
 ### Post in shopping cart
-    * as a logged in user i would like to be able to add food from the restaurant i choice to purchase
-       * i would like an add button to add to the shopping cart with whatever food i want
-         * i would like it to update whenever i change items
+   * as a logged in user i would like to be able to add food from the restaurant i choice to purchase
+      * i would like an add button to add to the shopping cart with whatever food i want
+        * i would like it to update whenever i change items
 
 ### Update my shopping cart 
-    * as a logged in user i would like to be able to update whats in my cart 
-       * when there is nothing in my cart i would like to be able to add a new menu item
+  * as a logged in user i would like to be able to update whats in my cart 
+    * when there is nothing in my cart i would like to be able to add a new menu item
 
 ### Delete menu item from my cart
   * as a logged in user i would like to be able to delete any items that are in my cart
