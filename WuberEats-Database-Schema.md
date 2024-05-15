@@ -16,10 +16,10 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| firstname   | string    | not null,                 |
-| lastname    | string    | not null                  |
-| username    | string    | not null                  |
-| email       | string    | not null                  |
+| firstname   | string(25)    | not null,                 |
+| lastname    | string(25)    | not null                  |
+| username    | string(25)    | not null                  |
+| email       | string(25)    | not null                  |
 | role        | string    | not null ("customer","owner)|
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -35,12 +35,12 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | owner_id     | integer   | foreign key to users.id   |
-| name        | string    | not null,                 |
-| address     | string    | not null,                 |
+| name        | string(50)    | not null,                 |
+| address     | string(100)    | not null,                 |
 | phone_number| integer   |                           |
-| cuisine     | string    | not null                  |
-| description | string    | not null                  |
-|hours_of_operation| string    | not null,            |
+| cuisine     | string(15)    | not null                  |
+| description | string(255)    | not null                  |
+|hours_of_operation| string(255)    | not null,            |
 |delivery_radius | integer   |                        |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -56,10 +56,10 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | restaurant_id | integer  | foreign key to restaurant.id |
-| name        | string    | not null,                 |
-| description | string    | not null                  |
-| price       | string    | not null                  |
-|category     | string    | not null,                 |
+| name        | string(50)    | not null,                 |
+| description | string(255)    | not null                  |
+| price       | string(50)    | not null                  |
+|category     | string(50)    | not null,                 |
 |is_available | boolean   | Default True              |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
