@@ -40,6 +40,7 @@ This page displays individual restaurant along with reviews and menu items, as w
 
 - `POST /new-restaurant`
 
+- `GET /restaurants` (see all restaurants)
 - `GET /restaurants/:restaurantId` (see individual restaurant)
 - `POST /restaurants/:restaurantId` (update restaurant)
 - `DELETE /restaurants/:restaurantId` (delete restaurant)
